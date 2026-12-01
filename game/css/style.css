@@ -1,0 +1,28 @@
+/* TIDELIGHT — page chrome around the canvas. The game art lives on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #060c1c; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #e8ecf5;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+}
+#wrap { max-width: 1280px; width: 100%; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #2e4a6b;
+  border-radius: 10px;
+  background: #082a44;
+  cursor: crosshair;
+  image-rendering: auto;
+}
+#hint {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #9aa4c0;
+  text-align: center;
+}
